@@ -1,0 +1,20 @@
+{
+  "name": "aibridge_test",
+  "package": "aibridge-test",
+  "version": "1.0.0",
+  "title": "مكتبة aibridge_test للغة APL",
+  "description": "مكتبة AIBridge للغة APL. كلمات عربية للغة APL تلف حزمة AIBridge.",
+  "entry": "aibridge_test_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aibridge-test"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aibridge_test"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aibridge_test"
+}
