@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة aibridge_test للغة APL
 
 مكتبة AIBridge للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `AIBridge`.
